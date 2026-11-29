@@ -4,7 +4,7 @@ description: "Einstein's equations allow loops in time. Hawking spent years tryi
 date: 2026-11-26
 category: science
 florida: false
-featured: true
+featured: false
 draft: false
 cover: "/uploads/originals/ff-tt-physics-featured.webp"
 coverAlt: "A rotating black hole with a thin loop of green light circling its glowing ring and returning to its start."
