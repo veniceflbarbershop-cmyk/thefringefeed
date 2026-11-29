@@ -4,9 +4,10 @@ import ItemCard from '../components/ItemCard.astro';
 import VideoCard from '../components/VideoCard.astro';
 import VideoScript from '../components/VideoScript.astro';
 import { getCollection } from 'astro:content';
+import { isPublished } from '../lib/published';
 import { items, videos, categories, catName, placeholder, timeAgo, longDate } from '../lib/data';
 
-const originals = (await getCollection('originals', ({ data }) => !data.draft)).sort((a, b) => +b.data.date - +a.data.date);
+const originals = (await getCollection('originals', ({ data }) => isPublished(data))).sort((a, b) => +b.data.date - +a.data.date);
 const leadOriginal = originals.find((o) => o.data.featured) ?? originals[0];
 const withImg = items.filter((i) => i.image);
 // Lead with a real fringe story: direct source, has a photo, not the broad science bucket.

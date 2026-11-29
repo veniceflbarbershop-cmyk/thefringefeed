@@ -1,8 +1,9 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
+import { isPublished } from '../../lib/published';
 import { catName, placeholder, longDate } from '../../lib/data';
-const posts = (await getCollection('originals', ({ data }) => !data.draft)).sort((a, b) => +b.data.date - +a.data.date);
+const posts = (await getCollection('originals', ({ data }) => isPublished(data))).sort((a, b) => +b.data.date - +a.data.date);
 ---
 <Base title="Fringe Originals" description="Original long-form investigations into UFOs, the paranormal, cryptids, ancient mysteries and fringe science.">
   <div class="wrap">

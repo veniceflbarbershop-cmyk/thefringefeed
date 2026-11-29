@@ -4,7 +4,7 @@ description: "For sixty years, people on LSD, DMT and ayahuasca have reported dy
 date: 2026-11-28
 category: paranormal
 florida: false
-featured: true
+featured: false
 draft: false
 cover: "/uploads/originals/ff-psy-rebirth-featured.webp"
 coverAlt: "A lone figure seen from behind stepping through a glowing mandala doorway, with faint past selves fading into the light beyond."
