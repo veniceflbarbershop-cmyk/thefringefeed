@@ -12,7 +12,7 @@ coverCaption: "AI-generated illustration"
 author: "The Fringe Feed"
 ---
 
-**TL;DR:** Three pieces of old footage and photography get passed around as proof that someone from the future slipped into the past. All three are real, unedited images. In every case, the thing that looks impossible turns out to have a period explanation: a hearing aid in 1928, a hockey team sweater and a Kodak in 1941, and possibly an experimental company radio in 1938. None of them proves time travel. One of them is still a little stranger than the debunkers admit.
+**TL;DR:** Three pieces of old footage and photography get passed around as proof that someone from the future slipped into the past. All three are real, unedited images. In every case, the thing that looks impossible turns out to have a period explanation: a hearing aid in 1928, a hockey team shirt and a Kodak in 1941, and possibly an experimental company radio in 1938. None of them proves time travel. One of them is still a little stranger than the debunkers admit.
 
 In our earlier piece, [If Time Travelers Are Here, Where Are They?](/originals/are-time-travelers-here/), we looked at the people who claimed to be from the future and the scientists who searched for them. This time we are looking at the other kind of evidence: the camera that supposedly caught one by accident.
 
