@@ -1,3 +1,6 @@
+/* Make the hidden attribute win over display rules on cards, so feed filters work. */
+[hidden] { display: none !important; }
+
 @import '@fontsource-variable/inter';
 @import '@fontsource-variable/space-grotesk';
 
